@@ -1,0 +1,8 @@
+# Dependencias Python del proyecto.
+# Instalar con:   pip install -r scripts/requirements.txt
+#
+# Mantenemos la lista lo más corta posible — el cliente debe poder
+# mantener el sistema sin lidiar con dependencias raras.
+
+pyodbc>=5.0      # Conexión a SQL Server vía ODBC. Es la librería estándar.
+tabulate>=0.9    # Solo para imprimir tablas bonitas en la terminal.
